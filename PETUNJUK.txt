@@ -1,0 +1,52 @@
+PANDUAN RDW ANDROID CENTER
+
+1. VIDEO INTRO
+   Masukkan video milikmu ke folder assets dan beri nama:
+   intro.mp4
+   Video akan diputar saat website dibuka. Setelah video selesai,
+   halaman utama tampil. Tombol Lewati intro juga tersedia.
+
+2. MENAMBAH APLIKASI DENGAN MUDAH
+   Buka file apps.js memakai editor teks/kode.
+   Cari kategori yang diinginkan:
+   - "apk-mobi"
+   - "tools-andro"
+   - "aplikasi-android"
+
+   Salin satu blok contoh aplikasi, lalu ubah:
+   nama         = nama aplikasi
+   ukuran       = ukuran file
+   developer    = nama pembuat
+   icon         = lokasi gambar di folder assets
+   linkDownload = alamat download
+
+   Contoh:
+   {
+     nama: "Aplikasi Baru",
+     ukuran: "20 MB",
+     developer: "RDW Developer",
+     icon: "assets/aplikasi-baru.png",
+     linkDownload: "https://contoh.com/aplikasi.apk"
+   },
+
+   Pastikan ada koma di antara dua data aplikasi. Jangan beri koma
+   pada item terakhir dalam daftar.
+
+3. GAMBAR
+   Simpan gambar logo sebagai assets/logo.png.
+   Simpan gambar icon aplikasi sesuai nama yang ditulis di apps.js.
+   Jika belum ada gambar, tampilan tetap berjalan.
+
+4. MUSIK
+   Masukkan empat file MP3 ke folder assets dengan nama:
+   music1.mp3, music2.mp3, music3.mp3, music4.mp3
+   Tombol musik tersedia di bagian atas. Browser mungkin meminta
+   pengunjung menekan tombol sebelum musik dapat diputar.
+
+5. TWEKS PC
+   Ubah tulisan pada variabel tweaksText di file apps.js.
+   Bagian ini hanya menampilkan teks, tanpa link download.
+
+6. BUKA WEBSITE
+   Buka index.html melalui browser. Untuk dipublikasikan, unggah
+   semua file dan folder dengan struktur yang sama ke hosting.

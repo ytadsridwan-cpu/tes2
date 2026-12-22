@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>RDW Android Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- VIDEO INTRO: ganti assets/intro.mp4 dengan video milikmu -->
+  <section id="intro" class="intro">
+    <video id="introVideo" autoplay muted playsinline>
+      <source src="assets/intro.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+    <div class="intro-overlay">
+      <div class="intro-label">RDW ANDROID CENTER</div>
+      <p>Menyiapkan halaman...</p>
+      <button id="skipIntro" type="button">Lewati intro</button>
+    </div>
+  </section>
+
+  <main id="site" class="site hidden">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Logo" onerror="this.style.display='none'">
+        <div><strong>RDW ANDROID CENTER</strong><small>ANDROID • TOOLS • PC TWEAKS</small></div>
+      </div>
+      <button id="musicButton" class="music-button" type="button">♫ Musik: OFF</button>
+    </header>
+
+    <nav class="nav">
+      <a href="#apk-mobi">APK MOBI</a>
+      <a href="#tools-andro">TOOLS ANDRO</a>
+      <a href="#aplikasi-android">APLIKASI ANDROID</a>
+      <a href="#tweks-pc">TWEKS PC</a>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow">WELCOME TO MY WEBSITE</span>
+      <h1>ANDROID <span>DOWNLOAD</span> CENTER</h1>
+      <p>Kumpulan aplikasi dan tools dalam satu tempat.</p>
+    </section>
+
+    <section id="apk-mobi" class="catalog-section">
+      <div class="section-heading"><div><span>01 / COLLECTION</span><h2>APK MOBI</h2></div><p>Daftar aplikasi pilihan</p></div>
+      <div id="apk-mobi-list" class="app-grid"></div>
+    </section>
+
+    <section id="tools-andro" class="catalog-section">
+      <div class="section-heading"><div><span>02 / COLLECTION</span><h2>TOOLS ANDRO</h2></div><p>Tools Android</p></div>
+      <div id="tools-andro-list" class="app-grid"></div>
+    </section>
+
+    <section id="aplikasi-android" class="catalog-section">
+      <div class="section-heading"><div><span>03 / COLLECTION</span><h2>APLIKASI ANDROID</h2></div><p>Aplikasi Android</p></div>
+      <div id="aplikasi-android-list" class="app-grid"></div>
+    </section>
+
+    <section id="tweks-pc" class="catalog-section">
+      <div class="section-heading"><div><span>04 / INFORMATION</span><h2>TWEKS PC</h2></div><p>Catatan dan informasi</p></div>
+      <pre id="tweaks-content" class="tweaks-box"></pre>
+    </section>
+
+    <footer>© 2026 RDW ANDROID CENTER • Dibuat dengan HTML, CSS & JavaScript</footer>
+  </main>
+
+  <audio id="backgroundMusic" preload="none"></audio>
+  <script src="apps.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
